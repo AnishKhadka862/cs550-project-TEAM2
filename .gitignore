@@ -1,0 +1,6 @@
+data/
+.ipynb_checkpoints/
+__pycache__/
+run_check.ipynb
+.venv/
+.DS_Store
