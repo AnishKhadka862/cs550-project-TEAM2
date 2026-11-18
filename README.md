@@ -18,7 +18,8 @@ D1 explored the Bay Bikes data and fixed the station-block target, validation sp
 
 ## Deliverable 2
 
-Deliverable 2 requirement is completed and provided in D2.md file under reports folder.
+- Deliverable 2 requirement is completed and provided in D2.md file under reports folder.
+
 D2 converts the D1 decisions into the modeling dataset and verifies the baseline. The pipeline builds one row per station, day, and one of four blocks, with net change as the target.
 
 ## Project structure
