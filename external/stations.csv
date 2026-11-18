@@ -1,0 +1,101 @@
+rank,station_id,name,trips_started_before_2026_07_06
+1,SF-E29-2,Market St at Steuart St,117839
+2,SF-J29,San Francisco Caltrain Station - Townsend St,114604
+3,SF-G27,Powell St BART North,95920
+4,SF-J23-1,Market St at 10th St,89045
+5,SF-P30,22nd St Caltrain Station,75017
+6,SF-E29-1,San Francisco Ferry Building,73827
+7,SF-J18,Grove St at Divisadero St,73776
+8,SF-K20,Pierce St at Haight St,73231
+9,SF-K19,Page St at Scott St,72657
+10,SF-A22,North Point St at Polk St,69825
+11,SF-L15,Waller St at Shrader St,69025
+12,SF-N22-2,17th St at Valencia St,68860
+13,SF-GGP-03,8th Ave at JFK Dr,68112
+14,SF-K16,Page St at Masonic Ave,66989
+15,SF-M20,Sanchez St at 15th St,66623
+16,SF-F28-2,Montgomery St BART,66070
+17,SF-H26,Powell St BART South,65306
+18,SF-L21,Market St at Dolores St,62782
+19,SF-O22,Mission Playground,61670
+20,SF-J21,Laguna St at Hayes St,60821
+21,SF-K29-1,Berry St at 4th St,58704
+22,SF-G29-1,Salesforce Transit Center,58610
+23,SF-I30,2nd St at Townsend St,58315
+24,SF-E23,Jackson St at Polk St,57604
+25,SF-K21,Koshland Park,55959
+26,SF-J23-2,S Van Ness Ave at Market St,55050
+27,SF-I24,San Francisco Public Library,54784
+28,SF-K30-3,4th St at Long Bridge St,54285
+29,SF-F29,Beale St at Howard St,54279
+30,SF-O30-2,Illinois St at 20th St,54174
+31,SF-M30-4,4th St at Gene Friend Way,54108
+32,SF-GGP-01,Pompei Circle at JFK Dr,53555
+33,SF-D29,Pier 1/2 at The Embarcadero,52078
+34,SF-J22-2,Grove St at Gough St,52061
+35,SF-J24,8th St at Ringold St,51924
+36,SF-C25,Powell St at Columbus Ave,51806
+37,SF-N28,Jackson Playground,51590
+38,SF-F26,Union Square,51165
+39,SF-N27,Rhode Island St at 17th St,51067
+40,SF-I25,Civic Center BART,50945
+41,SF-H29,2nd St at Folsom St,50658
+42,SF-K18,Broderick St at Oak St,50648
+43,SF-A20,Buchanan St at North Point St,50459
+44,SF-O21,Mission Dolores Park,50203
+45,SF-F23-2,Polk St at Bush St,49595
+46,SF-B28-2,Battery St at Filbert St,49499
+47,SF-J22-1,Octavia Blvd at Page St,49230
+48,SF-F27,Post St at Kearny St,49069
+49,SF-G20,Post St at Webster St,49013
+50,SF-G29-2,Folsom St at 1st St,48287
+51,SF-Q22-2,Valencia St at 24th St,48026
+52,SF-I21,Fulton St at Laguna St,47538
+53,SF-F28-1,Mechanics Monument Plaza,47001
+54,SF-M22-2,15th St at Valencia St,46889
+55,SF-K15-2,Fell St at Clayton St,46802
+56,SF-L26,Division St at Potrero Ave,46600
+57,SF-L20,Church St at Duboce Ave,46578
+58,SF-J17,McAllister St at Baker St,45971
+59,SF-C22,Green St at Van Ness Ave,45958
+60,SF-F30-1,The Embarcadero at Steuart St,45828
+61,SF-GGP-05,JFK Dr at Great Highway,45597
+62,SF-A27,The Embarcadero at Sansome St,45391
+63,SF-K17,Lyon St at Fell St,44886
+64,SF-E29-3,Mission St at Beale St,44850
+65,SF-O30,Esprit Park,44622
+66,SF-M30,4th St at 16th St,44248
+67,SF-F23-3,Larkin St at California St,43931
+68,SF-P22,21st St at Valencia St,43791
+69,SF-N20-1,16th St at Prosper St,43759
+70,SF-Q22-1,22nd St at Valencia St,43569
+71,SF-L22,Valencia St at Clinton Park,43103
+72,SF-F30-3,Folsom St at Main St,42808
+73,SF-J30,3rd St at King St,42556
+74,SF-O25-1,19th St at Florida St,42555
+75,SF-N24-2,Harrison St at 17th St,42499
+76,SF-A25,North Point St at Powell St,42403
+77,SF-J19,Alamo Square,42307
+78,SF-O23,19th St at Mission St,41954
+79,SF-M30-2,Terry Francois Blvd at Warriors Way,41927
+80,SF-Q23-3,24th St BART,41687
+81,SF-J25,Howard St at 8th St,40520
+82,SF-K27-2,Brannan St at 7th St,40292
+83,SF-F23,Polk St at Post St,40212
+84,SF-L30-1,4th St at Mission Bay Blvd S,39893
+85,SF-E28,Clay St at Battery St,39778
+86,SF-K26,8th St at Brannan St,39747
+87,SF-G19,Raymond Kimbell Playground,39636
+88,SF-C20-2,Webster St at Union St,39344
+89,SF-C26-1,Broadway at Kearny St,39095
+90,SF-O19,18th St at Noe St,38229
+91,SF-A25-2,Mason St at Bay St,38205
+92,SF-F28-3,Sansome St at Sutter St,38023
+93,SF-K22-1,Market St at Franklin St,37977
+94,SF-F26-2,Grant Ave at Sutter St,37792
+95,SF-N29,Mississippi St at 17th St,37778
+96,SF-M15,Carl St at Cole St,37689
+97,SF-D28,Davis St at Jackson St,37306
+98,SF-O24,Folsom St at 19th St,37058
+99,SF-B22,Chestnut St at Van Ness Ave,36557
+100,SF-O25-2,20th St at Bryant St,36519
