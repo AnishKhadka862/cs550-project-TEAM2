@@ -18,19 +18,43 @@ D1 explored the Bay Bikes data and fixed the station-block target, validation sp
 
 ## Deliverable 2
 
-- Deliverable 2 requirement is completed and provided in D2.md file under reports folder.
-
 D2 converts the D1 decisions into the modeling dataset and verifies the baseline. The pipeline builds one row per station, day, and one of four blocks, with net change as the target.
+
+The written report is [reports/D2.md](reports/D2.md), and the exploration notebook is [notebooks/D2_team.ipynb](notebooks/D2_team.ipynb).
+
+## Deliverable 3
+
+D3 trains a regularized linear model and a nonlinear model, compares them with the D2 four-week-mean baseline, and prepares a saved model for production scoring. The analysis notebook is [notebooks/D3_team.ipynb](notebooks/D3_team.ipynb), and the report with the search results, validation table, figures, and production evidence is [reports/D3.md](reports/D3.md).
+
+The selected models are Lasso with `alpha=0.01` and histogram gradient boosting with `learning_rate=0.1` and `max_leaf_nodes=63`. On the fixed August 3-30, 2026 validation period, their overall MAEs are 4.071 and 3.962 bikes, respectively, compared with 4.182 for the baseline. The production configuration selects the nonlinear model and refits on training and validation rows through August 30, 2026.
 
 ## Project structure
 
-- `notebooks/`: D1 and D2 team notebooks.
-- `src/`: D1 analysis plus the D2 build, cutoff, baseline, feature, and evaluation scripts.
+- `notebooks/`: D1, D2, and D3 team notebooks.
+- `src/`: D1 analysis; D2 dataset, feature, baseline, and evaluation scripts; D3 model, search, comparison, report, training, and scoring scripts.
 - `external/`: Fixed station and game input CSVs.
 - `data/baybikes/dev/`: Development trip archives and hourly weather data.
 - `data/modeling/`: Generated modeling dataset.
-- `reports/`: Required D2 CSV outputs and the written decision report.
-- `figures/`: D2 signal and missing-history plots.
+- `models/final/`: Production configuration, saved model, station list, and training-period record.
+- `reports/`: D2 and D3 tables, cutoff evidence, and written reports.
+- `figures/`: D2 exploration and D3 model and forecast figures.
+
+## D3 pipeline
+
+Use Python 3.10.6 and install the pinned packages in `requirements.txt`. Run these commands from the repository root, in order:
+
+```bash
+python src/build_dataset.py
+python src/search.py
+python src/compare.py
+python src/report.py
+python src/train_final.py --dev data/baybikes/dev --config models/final/config.json
+python src/score_production.py --dev data/baybikes/dev --production PRODUCTION_DIR --output predictions.csv
+```
+
+`PRODUCTION_DIR` must contain one monthly trip archive and that month's `weather_hourly.csv`. The scoring script loads the saved model and writes `predictions.csv` with `station_id`, `date`, `block`, and `forecast_change`; it does not fit a model. The supplied August 2026 smoke test generated 12,400 forecasts and printed `D3 scoring interface OK`. See [reports/D3.md](reports/D3.md) for MAE results, cutoff checks, figure captions, and the decision record.
+
+The D3 submission spec also calls for the team issue and reviewed pull request links, member-authored contribution reflections, and a pushed `d3-final` tag. Add those team-specific items before final submission.
 
 ## D2 pipeline
 
