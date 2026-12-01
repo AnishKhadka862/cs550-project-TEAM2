@@ -27,3 +27,8 @@ SAMPLE_STATIONS = ["SF-E29-2", "SF-I30", "SF-M30-2"]
 # the common station list uses trips before July 6, 2026, so the validation period starts on or after that day
 assert TRAIN_END >= MIN_VALIDATION_FIRST, "TRAIN_END, the first validation day, must be on or after 2026-07-06"
 assert TRAIN_END < VALID_LAST <= LAST_DAY, "the dates must satisfy TRAIN_END < VALID_LAST <= LAST_DAY"
+
+# Chosen from the training-only time-aware searches in reports/search_lasso.csv
+# and reports/search_nonlinear.csv.
+LASSO_ALPHA = 0.01
+NONLINEAR = {"learning_rate": 0.1, "max_leaf_nodes": 63}

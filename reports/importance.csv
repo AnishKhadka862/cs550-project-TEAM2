@@ -1,0 +1,13 @@
+feature,importance
+change_mean4,3.7254
+change_w52,0.3542
+block,0.2607
+game_end,0.0733
+station_id,0.0674
+weekday,0.0537
+change_w1,0.0496
+game_start,0.0197
+temperature,0.0061
+month,0.0
+holiday,0.0
+precipitation,-0.0008

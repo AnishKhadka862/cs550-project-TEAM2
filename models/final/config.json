@@ -1,0 +1,7 @@
+{
+ "train_end": "2026-08-03",
+ "valid_last": "2026-08-30",
+ "model": "nonlinear",
+ "params": {"learning_rate": 0.1, "max_leaf_nodes": 63},
+ "refit_on_validation": true
+}
